@@ -73,3 +73,6 @@ python agrodata_mini.py
 
 ## Nota tecnica
 El proyecto usa solo bibliotecas estandar de Python, para que sea facil de correr sin instalar dependencias.
+
+# Autor 
+Yesica Velez
